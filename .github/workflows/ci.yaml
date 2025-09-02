@@ -22,6 +22,7 @@ jobs:
     steps:
     - uses: actions/checkout@v5
 
+    # TODO: Check
     - uses: Swatinem/rust-cache@v2
 
     - name: Clippy
@@ -67,6 +68,7 @@ jobs:
     - name: Install `mdbook`
       run: cargo install mdbook
 
+    # TODO lintcheck PIN: 
     - name: Install `mdbook-linkcheck`
       run: |
         mkdir -p mdbook-linkcheck

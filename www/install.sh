@@ -24,6 +24,7 @@ OPTIONS:
 EOF
 }
 
+# TODO: use our pinned repository and realease
 crate=just
 url=https://github.com/casey/just
 releases=$url/releases
@@ -114,6 +115,7 @@ if [ -z "${dest-}" ]; then
   dest="$HOME/bin"
 fi
 
+# TODO: Pin our repo and release.
 if [ -z "${tag-}" ]; then
   tag=$(
     download https://api.github.com/repos/casey/just/releases/latest - |
